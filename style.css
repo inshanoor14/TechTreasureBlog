@@ -1,3 +1,4 @@
+
 body {
     font-family: Arial, sans-serif;
     background-color: #F5F2EC;
@@ -6,6 +7,28 @@ body {
     text-align: center;
 }
 
+/* Navigation Bar */
+.navbar {
+    background-color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+.navbar a {
+    display: inline-block;
+    background-color: transparent;
+    color: #565653;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0 8px;
+}
+
+.navbar a:hover {
+    background-color: #DCE5DC;
+}
+
+/* Header */
 header {
     background-color: #DCE5DC;
     padding: 45px 20px;
