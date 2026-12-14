@@ -26,5 +26,4 @@
 
 ## 4. Theme
 
-Minimalist technology blog with a soft,
-modern and elegant aesthetic.
+Minimalist Apple Aesthetic.
